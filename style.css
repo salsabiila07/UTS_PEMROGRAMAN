@@ -1,0 +1,160 @@
+/* === STYLE UTAMA === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+
+  /* 🌸 GRADASI PINK NIGHT ELEGAN — tanpa area putih terang */
+  background: linear-gradient(135deg, #eb3b84 0%, #eb5ea2 25%, #ec5798 55%, #fd076d 80%, #ee5494 100%);
+  background-attachment: fixed;
+  color: #fef6f9;
+  line-height: 1.6;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+/* Tambahan overlay lembut biar gak silau */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle at bottom right, rgba(40,0,30,0.4), rgba(0,0,0,0.2) 70%);
+  z-index: -1;
+}
+
+/* HEADER */
+#header {
+  background: linear-gradient(90deg, #fc78b1, #eb6f99, #ec407a);
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom: 3px solid rgba(255,255,255,0.2);
+  box-shadow: 0 4px 12px rgba(244,143,177,0.4);
+}
+
+/* NAVIGASI */
+nav {
+  display: flex;
+  justify-content: center;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+  padding: 12px;
+  gap: 25px;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+nav a {
+  color: #ffd6e8;
+  text-decoration: none;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.3s ease;
+}
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #ff80ab;
+  transition: width 0.3s ease;
+}
+nav a:hover {
+  color: #ffb6d2;
+}
+nav a:hover::after {
+  width: 100%;
+}
+
+/* MAIN LAYOUT */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 15px;
+  padding: 25px;
+  width: 300px;
+  box-shadow: 0 8px 20px rgba(255,182,193,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #fff0f6;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(255,182,193,0.35);
+}
+
+/* FOTO BIODATA — LINGKARAN DI TENGAH */
+.bio-photo {
+  display: block;
+  margin: 0 auto 15px auto;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ff80ab;
+  box-shadow: 0 6px 14px rgba(249, 248, 249, 0.988);
+  transition: transform 0.3s ease;
+}
+.bio-photo:hover {
+  transform: scale(1.05);
+}
+
+/* LIST BIODATA */
+.biodata-list {
+  list-style: none;
+  text-align: left;
+  margin-top: 10px;
+}
+.biodata-list li {
+  margin: 6px 0;
+  font-size: 15px;
+}
+.biodata-list strong {
+  color: #ffb6d2;
+}
+
+/* FOOTER */
+.site-footer {
+  margin-top: 36px;
+  padding: 26px 20px;
+  background: linear-gradient(90deg, #f65aa8, #ea659f, #c84c7f);
+  border-radius: 10px;
+  text-align: center;
+  color: #ffe5f0;
+  box-shadow: 0 4px 12px rgba(255,182,193,0.25);
+}
+.site-footer a {
+  color: #ffd6e8;
+  text-decoration: none;
+  font-weight: 600;
+}
+.site-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* ANIMASI */
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards;
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
